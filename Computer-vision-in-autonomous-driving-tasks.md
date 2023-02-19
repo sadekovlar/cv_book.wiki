@@ -1,8 +1,6 @@
-# Computer vision in autonomous driving tasks
-
 This project was first created as part of the undergraduate course "Image processing methods" at MISIS University and continues to develop to this day.
 
-## How To Contribute
+# How To Contribute
 
 Use Github Flow, so all code changes happen through pull requests
 1. Fork the repo and create your branch from main.
@@ -11,14 +9,14 @@ Use Github Flow, so all code changes happen through pull requests
 4. Make sure your code lints.
 5. Issue that pull request!
 
-## Document requirements
+# Document requirements
 
 When you intend to contribute something, you should assure:
 * File name 
 * Content structure
 * Content format (.py format files with comments)
 
-## Tools Used
+# Tools Used
 
 | Module or library | What is it for |
 | --- | --- |
