@@ -1,7 +1,10 @@
 # Computer vision in autonomous driving tasks
 This project was first created as part of the undergraduate course "Image processing methods" at MISIS University and continues to develop to this day.
 
-[Content of cource](https://github.com/sadekovlar/cv_book#content-in-development)
+To begin with, it is worth getting acquainted with [content of cource](https://github.com/sadekovlar/cv_book#content-in-development).
+
+Presentations on lectures can be found [here](http://www.sadekov.su/ed_23_23.php).
+
 ## How To Contribute
 
 Use Github Flow, so all code changes happen through pull requests
