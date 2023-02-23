@@ -1,9 +1,29 @@
 # Computer vision in autonomous driving tasks
 This project was first created as part of the undergraduate course "Image processing methods" at MISIS University and continues to develop to this day.
 
-To begin with, it is worth getting acquainted with [content of cource](https://github.com/sadekovlar/cv_book#content-in-development).
+To begin with, it is worth getting acquainted with content of cource and data to [download](https://github.com/sadekovlar/cv_book#data) additionally.
 
 Presentations on lectures can be found [here](http://www.sadekov.su/ed_23_23.php).
+
+## Сontent of cource
+
+* Module 1 Basic image operation
+* * Module 1a Camera, project and reproject points, bev transform
+* * Module 1b Camera calibration
+* * Module 1c Image compression
+* Module 2 Image preprocessing
+* * Module 2a Morphology
+* Module 3 Edge detector
+* Module 4 Feature point detector
+* * Module 4a Feature tracking, image comparison
+* * Module 4b Area detector. Segmentattion mapping
+* Module 5 Hough Detector for camera calibration
+* Module 6 Optical flow
+* Module 7 Stereovision. Disparity map, 3d point create
+* * Module 7a Stereovision. Camera calibration
+* Module 8 Visual odometry
+* Module 9 Structure for motion
+* Module 10 Video and inertial data fusion
 
 ## How To Contribute
 
